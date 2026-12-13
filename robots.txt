@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://YOUR-USERNAME.github.io/eye-j-survey/sitemap.xml
+
+# Crawl-delay for polite crawling (optional)
+Crawl-delay: 1
