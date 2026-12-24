@@ -1151,7 +1151,7 @@ button, input, select, textarea {
   inset: 0;
   background: 
     linear-gradient(135deg, rgba(10,22,40,0.92), rgba(10,22,40,0.85)),
-    url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=80') center/cover;
+    url('../assets/images/services/road-alignment.jpg') center/cover;
   z-index: 0;
 }
 
@@ -1433,3 +1433,21 @@ button, input, select, textarea {
   clip: rect(0,0,0,0);
   border: 0;
 }
+
+/* Logo image (header/footer) */
+.logo-img{width:46px;height:46px;object-fit:cover;border-radius:10px;background:#fff;flex:0 0 auto}
+.footer-brand .logo-img{width:54px;height:54px}
+
+/* Team hierarchy */
+.hierarchy{display:flex;flex-direction:column;align-items:center;gap:36px}
+.hierarchy-row{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;width:100%}
+.member-card{background:#fff;border-radius:var(--radius-lg);box-shadow:var(--shadow);overflow:hidden;text-align:center;padding-bottom:18px;width:100%}
+.member-card img{width:100%;height:280px;object-fit:cover;object-position:top center}
+.member-card.head{max-width:360px;border:2px solid var(--electric)}
+.member-card.head img{height:360px}
+.member-card.senior{max-width:320px}
+.member-card.senior img{height:320px}
+.member-card h3{color:var(--navy);font-size:1.05rem;margin:16px 10px 4px;letter-spacing:.02em}
+.member-card p{color:var(--electric-dark);font-weight:600;font-size:.92rem}
+@media(max-width:992px){.hierarchy-row{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.hierarchy-row{grid-template-columns:1fr 1fr;gap:14px}.member-card img{height:200px}.member-card.head img{height:320px}.logo{font-size:1rem}.logo-img{width:40px;height:40px}}
